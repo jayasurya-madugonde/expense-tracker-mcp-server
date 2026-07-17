@@ -1,0 +1,290 @@
+{
+  "categories": [
+    {
+      "name": "Food & Dining",
+      "subcategories": [
+        "Groceries",
+        "Restaurants",
+        "Fast Food",
+        "Cafe",
+        "Tea & Coffee",
+        "Bakery",
+        "Street Food",
+        "Snacks",
+        "Desserts",
+        "Food Delivery",
+        "Mess",
+        "Canteen",
+        "Beverages",
+        "Juices",
+        "Ice Cream",
+        "Cooking Ingredients"
+      ]
+    },
+    {
+      "name": "Transportation",
+      "subcategories": [
+        "Fuel",
+        "Public Transport",
+        "Bus",
+        "Train",
+        "Metro",
+        "Taxi",
+        "Cab",
+        "Auto Rickshaw",
+        "Ride Sharing",
+        "Parking",
+        "Toll",
+        "Vehicle Maintenance",
+        "Vehicle Service",
+        "Vehicle Insurance",
+        "Vehicle Registration",
+        "Tyres",
+        "Car Wash",
+        "Bike Maintenance"
+      ]
+    },
+    {
+      "name": "Housing",
+      "subcategories": [
+        "Rent",
+        "Home Loan",
+        "Maintenance",
+        "Repairs",
+        "Furniture",
+        "Home Decor",
+        "Cleaning Supplies",
+        "Appliances",
+        "Security",
+        "Society Charges"
+      ]
+    },
+    {
+      "name": "Utilities",
+      "subcategories": [
+        "Electricity",
+        "Water",
+        "Gas",
+        "Internet",
+        "Mobile Recharge",
+        "Landline",
+        "DTH",
+        "Cable TV",
+        "Garbage Collection",
+        "Laundry"
+      ]
+    },
+    {
+      "name": "Healthcare",
+      "subcategories": [
+        "Doctor Consultation",
+        "Medicines",
+        "Medical Tests",
+        "Hospital",
+        "Dental",
+        "Eye Care",
+        "Health Insurance",
+        "Physiotherapy",
+        "Mental Health",
+        "Vaccination",
+        "First Aid"
+      ]
+    },
+    {
+      "name": "Education",
+      "subcategories": [
+        "School Fees",
+        "College Fees",
+        "Tuition",
+        "Books",
+        "Stationery",
+        "Online Courses",
+        "Certifications",
+        "Examination Fees",
+        "Workshops",
+        "Coaching",
+        "Training"
+      ]
+    },
+    {
+      "name": "Shopping",
+      "subcategories": [
+        "Clothing",
+        "Footwear",
+        "Accessories",
+        "Bags",
+        "Jewelry",
+        "Electronics",
+        "Mobile Accessories",
+        "Computer Accessories",
+        "Home Essentials",
+        "Kitchen Items",
+        "Personal Care Products",
+        "Online Shopping"
+      ]
+    },
+    {
+      "name": "Entertainment",
+      "subcategories": [
+        "Movies",
+        "OTT Subscription",
+        "Music Subscription",
+        "Games",
+        "Gaming",
+        "Events",
+        "Concerts",
+        "Amusement Parks",
+        "Books",
+        "Magazines",
+        "Hobbies"
+      ]
+    },
+    {
+      "name": "Travel",
+      "subcategories": [
+        "Flight",
+        "Hotel",
+        "Hostel",
+        "Vacation",
+        "Tour Package",
+        "Visa",
+        "Travel Insurance",
+        "Local Transport",
+        "Travel Food",
+        "Luggage"
+      ]
+    },
+    {
+      "name": "Personal Care",
+      "subcategories": [
+        "Haircut",
+        "Salon",
+        "Spa",
+        "Cosmetics",
+        "Skincare",
+        "Grooming",
+        "Toiletries",
+        "Fitness",
+        "Gym Membership",
+        "Yoga"
+      ]
+    },
+    {
+      "name": "Family",
+      "subcategories": [
+        "Child Care",
+        "Parents",
+        "Education",
+        "Medical",
+        "Allowance",
+        "Family Gifts",
+        "Pet Care"
+      ]
+    },
+    {
+      "name": "Gifts & Donations",
+      "subcategories": [
+        "Birthday Gift",
+        "Wedding Gift",
+        "Festival Gift",
+        "Charity",
+        "Religious Donation",
+        "Tips"
+      ]
+    },
+    {
+      "name": "Financial",
+      "subcategories": [
+        "Bank Charges",
+        "ATM Charges",
+        "Credit Card Bill",
+        "Loan EMI",
+        "Interest",
+        "Taxes",
+        "Insurance Premium",
+        "Investment",
+        "Mutual Funds",
+        "Stocks",
+        "Emergency Fund"
+      ]
+    },
+    {
+      "name": "Business",
+      "subcategories": [
+        "Office Supplies",
+        "Software Subscription",
+        "Cloud Services",
+        "Hosting",
+        "Domain",
+        "Advertising",
+        "Client Meeting",
+        "Travel",
+        "Equipment",
+        "Freelancing"
+      ]
+    },
+    {
+      "name": "Technology",
+      "subcategories": [
+        "Software",
+        "App Purchase",
+        "Cloud Storage",
+        "AI Subscription",
+        "Developer Tools",
+        "Laptop",
+        "Mobile",
+        "Tablet",
+        "Peripherals",
+        "Repair"
+      ]
+    },
+    {
+      "name": "Subscriptions",
+      "subcategories": [
+        "Netflix",
+        "Amazon Prime",
+        "Spotify",
+        "YouTube Premium",
+        "ChatGPT",
+        "GitHub Copilot",
+        "Canva",
+        "Adobe",
+        "Microsoft 365",
+        "Google One",
+        "Other Subscription"
+      ]
+    },
+    {
+      "name": "Taxes & Government",
+      "subcategories": [
+        "Income Tax",
+        "Property Tax",
+        "Road Tax",
+        "Passport",
+        "Driving License",
+        "Government Fees",
+        "Fines",
+        "Penalties"
+      ]
+    },
+    {
+      "name": "Insurance",
+      "subcategories": [
+        "Health Insurance",
+        "Life Insurance",
+        "Vehicle Insurance",
+        "Travel Insurance",
+        "Home Insurance"
+      ]
+    },
+    {
+      "name": "Miscellaneous",
+      "subcategories": [
+        "Unexpected Expense",
+        "Lost Items",
+        "Replacement",
+        "Other"
+      ]
+    }
+  ]
+}

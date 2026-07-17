@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: expense-tracker-mcp-server
+    env: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python main.py"
+    envVars:
+      - key: MONGODB_URI
+        fromDatabase: mongodb_uri
